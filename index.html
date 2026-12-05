@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bresee Siding Cut Calculator</title>
+<style>
+:root{
+  --ink:#101c2b; --ink2:#18283c; --paper:#f7f5f0; --white:#fff;
+  --muted:#6c7784; --line:#dfe3e6; --ember:#d1552b; --cool:#1d5f88;
+  --font:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--font);color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:inherit;text-decoration:none}
+
+/* Layout */
+.wrap{max-width:1200px;margin:auto;padding:24px}
+.header{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px;margin-bottom:20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.header h1{font-size:1.4rem;font-weight:700}
+.btn{display:inline-block;padding:10px 16px;background:var(--ember);color:#fff;border-radius:5px;font-size:.85rem;font-weight:600;cursor:pointer}
+.btn:hover{background:#a9411f}
+
+/* Input Section */
+#inputs{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px;margin-bottom:20px}
+.inputs-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.input-group label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.input-group input{padding:10px 12px;border:1px solid var(--line);border-radius:6px;width:100%}
+
+/* Cut List */
+#cuts{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.cut-item{border-bottom:1px solid var(--line);padding:16px;background:#fff}
+.cut-item:last-child{border-bottom:none}
+.cut-item h4{margin-bottom:10px;color:var(--ink)}
+.cut-item .dims{font-size:.85rem;color:var(--muted);margin-bottom:8px}
+.cut-item .pieces{display:flex;gap:16px;flex-wrap:wrap}
+.piece{background:#f8f9fb;border:1px solid var(--line);border-radius:8px;padding:12px;flex:1;min-width:150px}
+.piece .dim{font-size:1.2rem;font-weight:700;color:var(--ember)}
+.piece .label{font-size:.75rem;color:var(--muted);margin-top:6px}
+.piece.waste{background:#fff8e1;border-color:#f0d2d2}
+
+/* Visual Guide */
+.visual{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px;margin-bottom:20px}
+.canvas-container{background:#f8f9fb;border:2px dashed var(--line);border-radius:8px;height:300px;display:flex;align-items:center;justify-content:center;margin-top:12px;cursor:pointer}
+.canvas-container:hover{border-color:var(--ember)}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="header">
+    <h1>Bresee Siding Cut Calculator</h1>
+    <button onclick="resetForm()" class="btn">New Project</button>
+  </div>
+
+  <div id="inputs">
+    <h2>Wall Dimensions</h2>
+    <div class="inputs-grid">
+      <div class="input-group">
+        <label>Wall Height (inches)</label>
+        <select id="height">
+          <option value="8">8 inches (standard)</option>
+          <option value="9" selected>9 inches (standard)</option>
+          <option value="10">10 inches (standard)</option>
+        </select>
+      </div>
+      <div class="input-group">
+        <label>Wall Width (feet)</label>
+        <input type="number" id="width" placeholder="e.g. 20" min="5" max="100">
+      </div>
+      <div class="input-group">
+        <label>Siding Length (feet)</label>
+        <input type="number" id="sidingLen" value="12" min="6" max="24">
+      </div>
+    </div>
+
+    <div style="margin-top:20px">
+      <h3>Openings (windows/doors)</h3>
+      <div id="openings">
+        <!-- Dynamic opening rows -->
+      </div>
+      <button onclick="addOpening()" style="margin-top:10px;padding:8px 16px;background:var(--cool);color:#fff;border-radius:5px;font-size:.8rem">Add Opening</button>
+    </div>
+
+    <button onclick="calculate()" class="btn" style="margin-top:20px">Calculate Cuts</button>
+  </div>
+
+  <div id="cuts" style="display:none">
+    <div style="padding:20px;border-bottom:1px solid var(--line)">
+      <h2>Cut List & Waste Analysis</h2>
+    </div>
+    <div id="cut-results"></div>
+  </div>
+</div>
+
+<script>
+// Panel dimensions: 9" (height) x 12' (length) = 9" x 144"
+const PANEL_H = 9; // inches
+const PANEL_W = 144; // inches (12 feet)
+
+function addOpening(idx=1){
+  const el = document.getElementById('openings');
+  el.insertAdjacentHTML('beforeend',
+    `<div class="input-group" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-items:end;margin-bottom:12px">
+      <div><label>Width ${idx} (inches)</label><input type="number" class="o-w" placeholder="36" min="12" max="120" value="36"></div>
+      <div><label>Height ${idx} (inches)</label><input type="number" class="o-h" placeholder="60" min="12" max="120" value="60"></div>
+      <div><button onclick="removeOpening(this)" style="height:34px;background:#f44336;color:#fff;border:none;border-radius:4px">✕</button></div>
+    </div>`
+  );
+}
+
+function removeOpening(btn){
+  btn.closest('.input-group').remove();
+  reindexOpenings();
+}
+
+function reindexOpenings(){
+  const els = document.querySelectorAll('#openings .input-group');
+  els.forEach((el,i)=>{
+    el.querySelector('label').textContent = 'Width '+(i+1);
+    el.querySelector('.o-w').placeholder = (i+1)*12;
+    el.querySelector('label').nextElementSibling.textContent = 'Height '+(i+1);
+  });
+}
+
+function resetForm(){
+  document.getElementById('height').value=9;
+  document.getElementById('width').value='';
+  document.getElementById('sidingLen').value=12;
+  document.getElementById('openings').innerHTML='';
+  document.getElementById('cuts').style.display='none';
+}
+
+function calculate(){
+  const h = parseInt(document.getElementById('height').value); // wall height
+  const w = parseInt(document.getElementById('width').value)*12; // convert to inches
+  const sidingLen = parseInt(document.getElementById('sidingLen').value)*12; // to inches
+  
+  // Parse openings
+  const openings=[];
+  document.querySelectorAll('#openings .input-group').forEach(el=>{
+    openings.push({
+      w: parseInt(el.querySelector('.o-w').value)||0,
+      h: parseInt(el.querySelector('.o-h').value)||0
+    });
+  });
+  
+  // Calculate panels needed
+  // Siding is 9" tall, so we need rows of siding to cover wall height
+  // But for 8/9/10" panels, height is handled differently
+  // Each panel is 9" high, 144" long
+  // For a wall of height H inches, we stack panels vertically
+  // For a wall of width W inches, we cut panels to length
+  
+  // Simplified calculation:
+  // Panels are 9" x 144" (9" tall, 12' long)
+  // Cut to fit: trim length as needed, use full panels for width
+  
+  const wallArea = h * w;
+  const panelArea = PANEL_H * PANEL_W;
+  
+  let panelsNeeded = Math.ceil(wallArea / panelArea);
+  let fullPanels = 0;
+  let trimmedPanels = 0;
+  let waste = 0;
+  
+  // Calculate cuts
+  const results=[];
+  
+  // For simplicity: assume siding runs horizontally
+  // Need (w / PANEL_W) panels horizontally, stacked vertically
+  
+  const cols = Math.ceil(w / PANEL_W);
+  const rows = Math.ceil(h / PANEL_H);  // Usually 1 row for 8/9/10" heights
+  
+  if (h <= 9) rows = 1;
+  if (h <= 10) rows = 1;
+  if (h > 10) rows = Math.ceil(h/9);
+  
+  // Calculate openings
+  const openingArea = openings.reduce((sum,o)=>sum+o.w*o.h,0);
+  
+  // Total cuts
+  const rawPanels = cols * rows;
+  const finalWidth = cols * PANEL_W;
+  const finalHeight = rows * PANEL_H;
+  
+  waste = (rawPanels * PANEL_AREA) - (wallArea - openingArea);
+  panelsNeeded = Math.ceil((wallArea - openingArea) / PANEL_AREA);
+  
+  // Render results
+  const el = document.getElementById('cut-results');
+  el.innerHTML = `
+    <div style="padding:20px">
+      <div style="display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr)">
+        <div style="text-align:center;padding:16px;background:#f0f8ff;border-radius:8px">
+          <div style="font-size:1.8rem;font-weight:800;color:var(--ember)">${panelsNeeded}</div>
+          <div style="font-size:.85rem;color:var(--muted)">Panels Needed</div>
+        </div>
+        <div style="text-align:center;padding:16px;background:#fff8e1;border-radius:8px">
+          <div style="font-size:1.8rem;font-weight:800;color:#8a4d00">${Math.round(waste)} sq in waste</div>
+          <div style="font-size:.85rem;color:var(--muted)">Material Waste</div>
+        </div>
+        <div style="text-align:center;padding:16px;background:#e6f4ea;border-radius:8px">
+          <div style="font-size:1.8rem;font-weight:800;color:#1d5f3a">${openings.length}</div>
+          <div style="font-size:.85rem;color:var(--muted)">Openings Cut Out</div>
+        </div>
+      </div>
+      
+      <h3 style="margin:20px 0 12px;font-size:1.1rem">Cut Pieces</h3>
+      <div class="piece-container" id="pieces">
+        <div style="padding:16px;text-align:center;color:var(--muted)">Calculating...</div>
+      </div>
+    </div>
+  `;
+  
+  // Generate cut pieces
+  const piecesEl = document.getElementById('pieces');
+  piecesEl.innerHTML = '';
+  
+  // Main wall piece
+  piecesEl.insertAdjacentHTML('beforeend',
+    `<div class="piece">
+      <div class="dim">${h}" x ${w}"</div>
+      <div class="label">Wall Panel</div>
+    </div>`
+  );
+  
+  // Opening pieces (waste)
+  if (openings.length > 0) {
+    piecesEl.insertAdjacentHTML('beforeend',
+      `<div style="margin-top:12px;font-size:.85rem;color:var(--muted)"><strong>Openings to cut out:</strong></div>`
+    );
+    openings.forEach((o,i)=>{
+      piecesEl.insertAdjacentHTML('beforeend',
+        `<div class="piece waste">
+          <div class="dim">${o.w}" x ${o.h}"</div>
+          <div class="label">Opening ${i+1}</div>
+        </div>`
+      );
+    });
+  }
+  
+  document.getElementById('cuts').style.display='block';
+}
+
+// Initialize with one opening
+addOpening();
+</script>
+</body>
+</html>
