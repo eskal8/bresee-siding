@@ -1,36 +1,33 @@
-# Bresee Siding Cut Calculator
+# Website Building Outreach for Industrial Clients
 
-A web calculator for siding installers to determine cut lists from wall measurements.
+Ready-to-send email outreach package for industrial website building services.
 
-## Live Demo
+## Files
 
-`https://eskal8.github.io/bresee-siding/`
+| File | Purpose |
+|------|---------|
+| `outreach-emails.txt` | 24 personalized emails ready to copy-paste |
+| `leads-complete.csv` | 24 qualified leads with contact info |
+| `index.html` | Portfolio page |
 
-## Usage
+## Contact
 
-1. Enter wall height (8", 9", or 10")
-2. Enter wall width in feet
-3. Add windows/doors (width × height in inches)
-4. Click "Calculate Cuts"
+- **Name**: Krimi
+- **Phone**: (417) 658-2706
+- **Email**: industrialwebdesign@outlook.com
+- **Portfolio**: rumblesupplyco.online
 
-## Output
+## Target Industries
 
-- Panels needed
-- Waste analysis
-- Visual cut pieces
+- Safety consultants (LOTO, arc flash)
+- Industrial controls/automation companies
+- PLC programming services
+- Electrical contractors
+- HVAC contractors
 
-## To Deploy
+## Next Steps
 
-```bash
-cd "C:/Users/krimi/Downloads/Data work/bresee-siding"
-ls -la
-git add -A
-git commit -m "Initial siding cut calculator"
-git push origin main
-```
-
-## Notes
-
-- Siding panels: 9" tall × 12' long (standard)
-- Panels cut to fit wall height
-- Openings subtracted from material calculation
+1. Review outreach-emails.txt
+2. Personalize each email with specific company details you notice
+3. Send 5-10 emails per day
+4. Track responses in leads-complete.csv
