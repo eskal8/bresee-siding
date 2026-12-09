@@ -12,7 +12,7 @@ Ready-to-send email outreach package for industrial website building services.
 
 ## Contact
 
-- **Name**: Krimi
+- **Name**: Kane Thornberry
 - **Phone**: (417) 658-2706
 - **Email**: industrialwebdesign@outlook.com
 - **Portfolio**: https://eskal8.github.io/industrial-web-solutions/
