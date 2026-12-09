@@ -15,7 +15,7 @@ Ready-to-send email outreach package for industrial website building services.
 - **Name**: Krimi
 - **Phone**: (417) 658-2706
 - **Email**: industrialwebdesign@outlook.com
-- **Portfolio**: rumblesupplyco.online
+- **Portfolio**: https://eskal8.github.io/industrial-web-solutions/
 
 ## Target Industries
 
