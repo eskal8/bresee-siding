@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Industrial Web Solutions – Websites for safety, controls and electrical firms</title>
+<meta name="claude:search" content="Portfolio site for Industrial Web Solutions, a web design studio for industrial businesses. Shows recent work (a flag store, an HVAC business app and a template site) plus three concept builds for a safety consultancy, a PLC and SCADA integrator, and an electrical contractor, plus services, process and a contact block. Styled like an engineering drawing sheet with a title block.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#eceeed; --sheet:#f7f8f7; --ink:#15233b; --mute:#4f5b6e; --line:#15233b; --hair:#c5cac9; --signal:#f2b705; --on-signal:#15233b;
+  --head:"Barlow Condensed","Arial Narrow",Impact,sans-serif; --body:"Barlow","Helvetica Neue",Arial,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#10161f; --sheet:#171f2b; --ink:#e9edf2; --mute:#9aa7b8; --line:#8ea0b8; --hair:#2b3646;}}
+:root[data-theme="dark"]{--paper:#10161f; --sheet:#171f2b; --ink:#e9edf2; --mute:#9aa7b8; --line:#8ea0b8; --hair:#2b3646;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.55 var(--body)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+header{border-bottom:2px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.logo{font:700 24px/1 var(--head);letter-spacing:.02em;text-decoration:none}
+nav{display:flex;gap:22px;font-weight:500;font-size:16px}
+nav a{text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--signal)}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1;margin:0}
+h1{font-size:clamp(46px,8vw,92px);letter-spacing:-.005em}
+h2{font-size:clamp(34px,5vw,54px);margin-bottom:12px}
+h3{font-size:26px;margin-bottom:6px}
+.hero{padding:56px 0 64px;display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:end}
+.hero p{max-width:34em;color:var(--mute);margin:20px 0 28px}
+.btn{display:inline-block;background:var(--signal);color:var(--on-signal);font-weight:600;padding:14px 22px;text-decoration:none;border:2px solid var(--line)}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.tb{width:100%;border-collapse:collapse;background:var(--sheet);border:2px solid var(--line);font-size:15px}
+.tb th,.tb td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.tb th{font:600 13px/1.2 var(--body);color:var(--mute);width:34%;background:transparent}
+.tb td strong{font:700 22px/1.1 var(--head)}
+section{padding:64px 0;border-top:2px solid var(--line)}
+.lede{max-width:38em;color:var(--mute);margin:0 0 36px}
+.note{display:inline-block;border:2px solid var(--line);background:var(--signal);color:var(--on-signal);font-weight:600;font-size:15px;padding:4px 10px;margin-bottom:18px}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:var(--sheet);border:2px solid var(--line);display:flex;flex-direction:column}
+.card .meta{padding:18px 18px 20px;border-top:2px solid var(--line);flex:1}
+.card .meta p{margin:8px 0 12px;color:var(--mute);font-size:16px}
+.card ul{margin:0;padding-left:18px;font-size:15px}
+.work.real .meta{border-top:0}
+.work.real .tag{font-size:14px;color:var(--mute);font-weight:600;margin:0 0 6px}
+.frame{background:#fff;color:#111;font:400 12px/1.3 Arial,sans-serif;overflow:hidden;aspect-ratio:4/3;display:flex;flex-direction:column}
+.chrome{background:#d9dcdf;padding:6px 8px;display:flex;gap:5px;align-items:center}
+.chrome i{width:8px;height:8px;border-radius:50%;background:#9aa0a6}
+.chrome b{margin-left:8px;background:#fff;border-radius:3px;font-weight:400;color:#666;font-size:10px;padding:2px 8px;flex:1}
+.s{flex:1;display:flex;flex-direction:column;background:var(--bg);color:var(--fg)}
+.s nav{background:var(--nav);color:#fff;padding:8px 12px;display:flex;justify-content:space-between;font-size:10px;font-weight:700}
+.s nav span:last-child{opacity:.8;font-weight:400}
+.s .h{padding:16px 14px 10px;flex:1}
+.s .h strong{display:block;font:700 22px/1.05 "Barlow Condensed","Arial Narrow",sans-serif;max-width:12em}
+.s .h em{display:block;font-style:normal;margin:6px 0 10px;opacity:.75;font-size:10.5px}
+.s .h u{display:inline-block;background:var(--acc);color:var(--accfg,#fff);text-decoration:none;padding:5px 10px;font-weight:700;font-size:10px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 14px 14px}
+.tiles div{background:var(--tile);color:var(--tilefg,#fff);padding:8px 6px;font-size:9.5px;font-weight:700;min-height:40px}
+.t1{--bg:#fff;--fg:#1b2a22;--nav:#1e5b3a;--acc:#e8541e;--tile:#e6efe9;--tilefg:#1e5b3a}
+.t2{--bg:#0f1b2d;--fg:#e8f0fa;--nav:#08111f;--acc:#2fd0c3;--accfg:#08111f;--tile:#1a2c45;--tilefg:#9fe9e2}
+.t3{--bg:#f4f1ea;--fg:#231f1b;--nav:#2b2b2b;--acc:#f2b705;--accfg:#231f1b;--tile:#d8d2c4;--tilefg:#231f1b}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2px solid var(--line);background:var(--sheet)}
+.feat div{padding:22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feat div:nth-child(3n){border-right:0}
+.feat div:nth-last-child(-n+3){border-bottom:0}
+.feat p{margin:6px 0 0;color:var(--mute);font-size:16px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:2px solid var(--line);background:var(--sheet);counter-reset:s}
+ol.steps li{padding:22px;border-right:1px solid var(--line);counter-increment:s}
+ol.steps li:last-child{border-right:0}
+ol.steps li::before{content:"Step " counter(s);display:block;font:600 14px var(--body);color:var(--mute);margin-bottom:6px}
+ol.steps p{margin:6px 0 0;color:var(--mute);font-size:16px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+footer{border-top:2px solid var(--line);padding:22px 0;font-size:14px;color:var(--mute)}
+@media (max-width:860px){
+  .hero,.contact{grid-template-columns:1fr;gap:32px}
+  .work{grid-template-columns:1fr}
+  .feat{grid-template-columns:1fr}.feat div{border-right:0!important;border-bottom:1px solid var(--line)!important}.feat div:last-child{border-bottom:0!important}
+  ol.steps{grid-template-columns:1fr 1fr}ol.steps li:nth-child(2){border-right:0}ol.steps li:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  nav{gap:16px}
+}
+@media (max-width:480px){ol.steps{grid-template-columns:1fr}ol.steps li{border-right:0;border-bottom:1px solid var(--line)}ol.steps li:last-child{border-bottom:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top">Industrial Web Solutions</a>
+  <nav><a href="#work">Sample work</a><a href="#included">What’s included</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <h1>Websites for the people who keep plants running.</h1>
+    <p>I spent 15+ years as a controls project engineer working with PLCs, SCADA and automation. Now I build sites that speak to technical buyers, with your projects, certifications and contact details in front of the people who hire you.</p>
+    <a class="btn" href="#contact">Ask for a free site review</a>
+  </div>
+  <table class="tb" aria-label="Project summary">
+    <tr><th>Project</th><td><strong>Your new website</strong></td></tr>
+    <tr><th>Built for</th><td>Safety, controls, electrical and maintenance firms</td></tr>
+    <tr><th>Works on</th><td>Phones, tablets and shop-floor laptops</td></tr>
+    <tr><th>Drawn by</th><td>A former controls project engineer, 15+ years in the field</td></tr>
+    <tr><th>Status</th><td>Taking new clients</td></tr>
+  </table>
+</div>
+
+<section id="work"><div class="wrap">
+  <h2>Recent work</h2>
+  <p class="lede">Sites and tools I’ve built for small and industrial businesses.</p>
+  <div class="work real" style="margin-bottom:64px">
+    <article class="card"><div class="meta"><p class="tag">Live site</p><h3>Rumble Supply Co.</h3><p>Flag store with a custom flag builder. 6 wooden flag products and 30 DTF apparel items.</p><ul><li>Interactive flag designer</li><li>Photo gallery</li><li>Email quote system</li></ul><p style="margin:12px 0 0"><a href="https://rumblesupplyco.online" rel="noopener">rumblesupplyco.online</a></p></div></article>
+    <article class="card"><div class="meta"><p class="tag">Business app</p><h3>R&amp;T Heat &amp; Air</h3><p>A 6-page dashboard that runs an HVAC business, with touch controls that work on a phone.</p><ul><li>Jobs calendar and customer database</li><li>Bids, estimates and parts tracking</li><li>Leads pipeline</li></ul></div></article>
+    <article class="card"><div class="meta"><p class="tag">Template site</p><h3>Clark</h3><p>Commercial HVAC contractor website, built to show responsive design for industrial audiences.</p><ul><li>Services and testimonials</li><li>Service area map</li><li>SEO-optimized content</li></ul></div></article>
+  </div>
+  <span class="note">Concept designs</span>
+  <h2>What a site for your trade can look like</h2>
+  <p class="lede">Mockups for three kinds of business I want to work with, each built around what that customer needs to see before picking up the phone.</p>
+  <div class="work">
+    <article class="card">
+      <div class="frame"><div class="chrome"><i></i><i></i><i></i><b>safetyconsulting-concept.com</b></div>
+        <div class="s t1"><nav><span>Safety Consulting</span><span>Programs · Training · Contact</span></nav>
+        <div class="h"><strong>Lockout/tagout programs your crew will actually follow.</strong><em>OSHA-aligned documentation and training</em><u>Request a program review</u></div>
+        <div class="tiles"><div>LOTO audits</div><div>Training</div><div>Certifications</div></div></div></div>
+      <div class="meta"><h3>Safety consultancy</h3><p>Builds trust fast with credentials up front and a clear way to ask for an audit.</p>
+        <ul><li>Certification and credential section</li><li>Program and training pages</li><li>Audit request form</li></ul></div>
+    </article>
+    <article class="card">
+      <div class="frame"><div class="chrome"><i></i><i></i><i></i><b>controlsintegrator-concept.com</b></div>
+        <div class="s t2"><nav><span>Controls &amp; Automation</span><span>Projects · Systems · Contact</span></nav>
+        <div class="h"><strong>PLC and SCADA systems, commissioned and documented.</strong><em>Project gallery with scope, platform and results</em><u>See recent projects</u></div>
+        <div class="tiles"><div>SCADA</div><div>PLC upgrades</div><div>P&amp;ID docs</div></div></div></div>
+      <div class="meta"><h3>Controls and automation</h3><p>Turns finished jobs into a project gallery that engineers and plant managers can scan.</p>
+        <ul><li>Case studies by industry and platform</li><li>Systems and brands supported</li><li>Service area and response info</li></ul></div>
+    </article>
+    <article class="card">
+      <div class="frame"><div class="chrome"><i></i><i></i><i></i><b>electrical-concept.com</b></div>
+        <div class="s t3"><nav><span>Commercial Electrical</span><span>Work · Licenses · Contact</span></nav>
+        <div class="h"><strong>Commercial and industrial electrical, done right.</strong><em>Licensed, insured and 18 years in the field</em><u>Get a quote</u></div>
+        <div class="tiles"><div>Panel work</div><div>Motor controls</div><div>Lighting</div></div></div></div>
+      <div class="meta"><h3>Electrical contractor</h3><p>Lets a photo gallery and licensing details do the selling, with a quote form that works on a phone.</p>
+        <ul><li>Work gallery with job details</li><li>License and insurance info</li><li>Quick quote request</li></ul></div>
+    </article>
+  </div>
+</div></section>
+
+<section id="included"><div class="wrap">
+  <h2>What’s included</h2>
+  <p class="lede">Every site is built to be found, trusted and used from a truck.</p>
+  <div class="feat">
+    <div><h3>Mobile first</h3><p>Reads and loads well on a phone, because that’s where most first visits happen.</p></div>
+    <div><h3>Project gallery</h3><p>Show finished work with photos, scope and results so prospects see proof.</p></div>
+    <div><h3>Certifications up front</h3><p>Licenses, safety credentials and insurance placed where buyers look for them.</p></div>
+    <div><h3>Quote requests</h3><p>A short form that sends the job details to your inbox, with phone and email always visible.</p></div>
+    <div><h3>Local search basics</h3><p>Page titles, service areas and business listings set up so nearby customers find you.</p></div>
+    <div><h3>Easy to update</h3><p>Add a new project or change a phone number without calling a developer.</p></div>
+  </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <h2>How it works</h2>
+  <p class="lede">You keep running your business. I need a short call and a handful of photos.</p>
+  <ol class="steps">
+    <li><h3>Talk</h3><p>A short call about your work, your best customers and what you want the site to do.</p></li>
+    <li><h3>Draft</h3><p>I send a working first draft using your real projects and credentials.</p></li>
+    <li><h3>Revise</h3><p>You mark up what to change and I update it until you’re happy.</p></li>
+    <li><h3>Launch</h3><p>Your site goes live on your domain, and I show you how to keep it current.</p></li>
+  </ol>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+  <div>
+    <h2>Let’s look at your current site</h2>
+    <p class="lede">Send me your website address, or tell me you don’t have one yet. I’ll reply with a few specific suggestions at no charge.</p>
+    <a class="btn" href="mailto:industrialwebdesign@outlook.com?subject=Website%20review">Email me</a>
+  </div>
+  <table class="tb" aria-label="Contact details">
+    <tr><th>Business</th><td><strong>Industrial Web Solutions</strong></td></tr>
+    <tr><th>Email</th><td><a href="mailto:industrialwebdesign@outlook.com">industrialwebdesign@outlook.com</a></td></tr>
+    <tr><th>Phone</th><td><a href="tel:+14176582706">(417) 658-2706</a></td></tr>
+    <tr><th>Serving</th><td>Missouri, Kansas and Oklahoma, remote</td></tr>
+    <tr><th>Best for</th><td>Safety, controls, electrical, maintenance</td></tr>
+  </table>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Industrial Web Solutions. Concept designs shown are not real businesses.</div></footer>
+</body>
+</html>
