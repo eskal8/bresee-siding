@@ -44,8 +44,26 @@ EMAILS_DIR = HERE / "emails"
 LEADS_FILE = HERE / "prospects.csv"
 SENT_LOG = HERE / "sent_emails.csv"
 
-OUTLOOK_EMAIL = os.environ.get("OUTLOOK_EMAIL", "industrialwebsolutions@outlook.com")
-OUTLOOK_APP_PASSWORD = os.environ.get("OUTLOOK_APP_PASSWORD", "")
+SMTP_SERVER = os.environ.get("SMTP_SERVER", "smtp-mail.outlook.com")
+SMTP_PORT = int(os.environ.get("SMTP_PORT", "587"))
+OUTLOOK_EMAIL = os.environ.get("SMTP_EMAIL", "industrialwebsolutions@outlook.com")
+OUTLOOK_APP_PASSWORD = os.environ.get("SMTP_PASSWORD", "")
+
+# Gmail works today with an app password. Outlook.com personal accounts cannot:
+# Microsoft disables SMTP AUTH server-side (535 5.7.139) with no user setting.
+PRESETS = {
+    "gmail":   ("smtp.gmail.com", 587, "yourname@gmail.com"),
+    "zoho":    ("smtp.zoho.com", 587, "kane@industrialweb.site"),
+    "outlook": ("smtp-mail.outlook.com", 587, "industrialwebsolutions@outlook.com"),
+}
+
+def _get_password():
+    """Prompt for the app password if it wasn't supplied via the environment."""
+    import getpass
+    try:
+        return getpass.getpass("Outlook app password (hidden): ").strip()
+    except Exception:
+        return input("Outlook app password: ").strip()
 SENDER_NAME = "Kane Thornberry"
 PHONE = "(417) 658-2706"
 
@@ -131,19 +149,25 @@ def build_message(to, subject, filename):
 
 
 def main():
+    if "--provider" in sys.argv:
+        name = sys.argv[sys.argv.index("--provider") + 1].lower()
+        if name not in PRESETS:
+            sys.exit(f"Unknown provider {name}. Pick from: {', '.join(PRESETS)}")
+        host, port, email = PRESETS[name]
+        globals()["SMTP_SERVER"] = host
+        globals()["SMTP_PORT"] = port
+        if "SMTP_EMAIL" not in os.environ:
+            globals()["OUTLOOK_EMAIL"] = email
     dry = "--dry-run" in sys.argv
     limit = None
     if "--limit" in sys.argv:
         limit = int(sys.argv[sys.argv.index("--limit") + 1])
 
     if not dry and not OUTLOOK_APP_PASSWORD:
-        sys.exit("ERROR: OUTLOOK_APP_PASSWORD is not set.\n"
-                 "  Generate an app password at https://account.microsoft.com/security\n"
-                 "  then set it for this shell:\n"
-                 '    cmd:         set OUTLOOK_APP_PASSWORD=xxxx\n'
-                 "    powershell:  $env:OUTLOOK_APP_PASSWORD='xxxx'\n"
-                 "    bash:        export OUTLOOK_APP_PASSWORD=xxxx\n"
-                 "  Test safely first with --dry-run.")
+        pw = _get_password()
+        if not pw:
+            sys.exit("No password given - nothing sent.")
+        globals()["OUTLOOK_APP_PASSWORD"] = pw
 
     leads = load_leads()
     templates = load_templates()
