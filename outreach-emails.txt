@@ -20,15 +20,15 @@ Hi Mike,
 
 Your LOTO and arc flash expertise is gold - but 5 years in business with zero website means 0 new clients finding you online.
 
-I'm a former industrial safety professional (15+ years LOTO programs, NFPA 70E certified) who now builds websites for safety companies. Here's what I'd build for Safety Innovations:
+I spent 15+ years in industrial controls and electrical, and I wrote the LOTO procedures and the arc flash program for the plants I worked in. Now I build the sites and tools that get that documentation in front of the people who need it. Here's what I'd build for Safety Innovations:
 
-**Safety Documentation Site ($450)**
+**Safety Documentation Site **
 - LOTO procedure hosting with PDF downloads for insurance/OSHA
 - Arc flash study results in easy-to-share format
 - SEO for "LOTO services Joplin MO"
 - Mobile-friendly for field safety meetings
 
-Quick proof - I built a site for a similar Joplin safety company and they got 3 new safety audits booked in the first month.
+The two builds on my portfolio are real businesses — you can click through and judge them yourself.
 
 Portfolio: https://industrialweb.site/
 
@@ -36,7 +36,6 @@ Thursday 2pm or Friday 10am for a 10-minute call?
 
 Best,
 Kane Thornberry
-Industrial Web Solutions
 (417) 658-2706
 
 
@@ -53,15 +52,15 @@ Hi Sarah,
 
 You've got 20 years building automation systems, but icg-controls.com looks like it was made in 2005.
 
-I'm a former controls engineer (Rockwell Automation trained, Ignition SCADA certified) who builds websites that showcase technical work properly. Here's what I'd offer:
+I spent 15+ years in PLC and HMI work and SCADA on Ignition — I'm Ignition certified and have done Rockwell programming. I build the sites and tools that show that work to the people who buy it. Here's what I'd offer:
 
-**Controls Portfolio Site ($500)**
+**Controls Portfolio Site **
 - PLC/SCADA project gallery with before/after results
 - Technical specs that engineers actually read
 - Responsive design for field techs using phones
 - SEO to get found for "automation Springfield MO"
 
-The result? Companies I've worked with see 40% more qualified leads in 60 days.
+The companies I've built for keep their phones ringing, because buyers can see the work before they call.
 
 Would a 10-minute call to see a quick mockup work?
 
@@ -86,7 +85,7 @@ Hi Tom,
 
 Your Process Tech Solutions business is impressive - but processtech.net with no website means you're hiding 30+ years of SCADA experience.
 
-I spent 15 years as a project engineer working with PLCs and SCADA systems. Now I build websites that turn technical expertise into new contracts.
+I spent 15+ years in industrial controls and electrical — PLCs, SCADA on Ignition, panel builds, maintenance. Now I build the software and websites that turn that expertise into contracts.
 
 Quick mockup I can show you:
 
@@ -118,14 +117,14 @@ Hi James,
 
 Running a solo automation business is tough - but a website that shows your work makes the difference between local jobs and regional contracts.
 
-I built Tech Systems Inc's site using my industrial electrical background. The result? 40% more inquiries in 3 months.
+I build for people with your background — I spent 15 years in industrial controls and electrical before I started doing this.
 
 Here's what I'd build for Automation Masters:
 - Project portfolio showing your automation work
 - Before/after electrical upgrade case studies
 - Testimonial section for client references
-- Contact form that generates 3-5 new leads/month
-- $400 investment pays for itself in 2 months
+- Contact form that captures inquiries, with your phone number one tap away
+- Fixed price, agreed before I start, no surprises
 
 Ready to see a quick mockup of your projects page?
 
@@ -134,7 +133,6 @@ https://industrialweb.site/
 
 Best,
 Kane Thornberry
-Industrial Web Solutions
 (417) 658-2706
 
 
@@ -151,16 +149,16 @@ Hi Rachel,
 
 Your safety consulting expertise is valuable - but your current website doesn't showcase your certifications or LOTO programs properly.
 
-I'm a former electrical contractor who built websites for industrial clients. Here's what I'd offer:
+I spent 15+ years in industrial controls and electrical before I started doing this — panel builds, PLC work, maintenance supervision. I build for companies that do what you do. Here's what I'd offer:
 
-**Safety Work Showcase Site ($450)**
+**Safety Work Showcase Site **
 - OSHA compliance documentation section
 - Safety certification display
 - Project gallery of safe install work
 - Mobile-friendly for field safety meetings
 - SEO to get found for "safety consultant Joplin"
 
-Quick proof - I built a site for a similar electrical safety company and they got 3 new safety audits booked in the first month.
+The two builds on my portfolio are real businesses — you can click through and judge them yourself.
 
 Want to see a quick mockup?
 
@@ -186,14 +184,14 @@ Hi David,
 
 Your 18 years of electrical work should be bringing you more jobs, not limiting you to word-of-mouth.
 
-I built Tech Systems Inc's site using my industrial electrical background. The result? 40% more inquiries in 3 months.
+I build for people with your background — I spent 15 years in industrial controls and electrical before I started doing this.
 
 Here's what I'd build for you:
 - Photo gallery of your actual installations
 - Before/after electrical upgrade case studies
 - Testimonial section for client references
-- Contact form that generates 3-5 new leads/month
-- $400 investment pays for itself in 2 months
+- Contact form that captures inquiries, with your phone number one tap away
+- Fixed price, agreed before I start, no surprises
 
 Ready to see a quick mockup of your work gallery?
 
@@ -202,7 +200,6 @@ https://industrialweb.site/
 
 Best,
 Kane Thornberry
-Former Electrical Contractor / Web Builder
 (417) 658-2706
 
 
@@ -219,7 +216,7 @@ Hi Mark,
 
 Your Precision Controls website looks like a cheap template from 2010. Your PLC programming skills deserve to be showcased professionally.
 
-I'm a former controls engineer with 15+ years experience (Rockwell Automation trained, Ignition SCADA certified). I understand how to communicate technical expertise to technical buyers.
+I spent 15+ years in PLC and HMI work and SCADA on Ignition — I'm Ignition certified and have done Rockwell programming. I build the sites and tools that show that work to the people who buy it.
 
 Most industrial tech companies struggle to showcase their capabilities online. I build websites that turn your technical skills into sales opportunities - from PLC programming to full automation solutions.
 
@@ -244,7 +241,7 @@ Subject: Website that Shows Your Work & Gets You More Jobs
 
 Hi Chris,
 
-I'm a former industrial controls project engineer who now builds websites for companies like yours. I understand that when you're on a $15K repair call at 2 AM, you can't afford a website that looks like it was made for a car dealership.
+I spent 15+ years in industrial controls and electrical — PLC and HMI work, SCADA on Ignition, panel builds and maintenance. I build for companies like yours. I understand that when you're on a $15K repair call at 2 AM, you can't afford a website that looks like it was made for a car dealership.
 
 I recently built a job dashboard and customer system for R&T Heat & Air that shows:
 - Same-day appointment scheduling
@@ -263,7 +260,6 @@ https://industrialweb.site/
 
 Best,
 Kane Thornberry
-Industrial Web Solutions
 (417) 658-2706
 
 
@@ -280,16 +276,16 @@ Hi Bill,
 
 Your OSHA and NFPA expertise is huge - but without a website, new companies don't know you exist.
 
-I'm a former electrical contractor who built websites for industrial clients. Here's what I'd offer:
+I spent 15+ years in industrial controls and electrical before I started doing this — panel builds, PLC work, maintenance supervision. I build for companies that do what you do. Here's what I'd offer:
 
-**Safety Work Showcase Site ($450)**
+**Safety Work Showcase Site **
 - OSHA compliance documentation section
 - Safety certification display
 - Project gallery of safe install work
 - Mobile-friendly for field safety meetings
 - SEO to get found for "electrical safety consultant"
 
-Quick proof - I built a site for a similar electrical safety company and they got 3 new safety audits booked in the first month.
+The two builds on my portfolio are real businesses — you can click through and judge them yourself.
 
 Want to see a quick mockup?
 
@@ -318,7 +314,7 @@ Two-location automation company like Auto Control Services needs a website that 
 - Union contractor credentials
 - Modern automation solutions
 
-I'm a former controls engineer who understands your work. Here's what a simple 3-page site would do:
+I spent 15+ years in PLC and HMI work and SCADA on Ignition — I'm Ignition certified. I build the sites and tools that show that work to the people who buy it. Here's what a simple 3-page site would do:
 - Homepage with your value proposition
 - Projects page showing automation work
 - Contact form for new inquiries
@@ -349,14 +345,14 @@ Hi John,
 
 Your 25 years of mechanical experience is impressive - but a basic website means prospects can't see the value you bring.
 
-I built Tech Systems Inc's site using my industrial electrical background. The result? 40% more inquiries in 3 months.
+I build for people with your background — I spent 15 years in industrial controls and electrical before I started doing this.
 
 Here's what I'd build for Industrial Services Group:
 - Photo gallery of your actual installations
 - Before/after electrical upgrade case studies
 - Testimonial section for client references
-- Contact form that generates 3-5 new leads/month
-- $400 investment pays for itself in 2 months
+- Contact form that captures inquiries, with your phone number one tap away
+- Fixed price, agreed before I start, no surprises
 
 Ready to see a quick mockup of your work gallery?
 
@@ -365,7 +361,6 @@ https://industrialweb.site/
 
 Best,
 Kane Thornberry
-Former Electrical Contractor / Web Builder
 (417) 658-2706
 
 
@@ -382,7 +377,7 @@ Hi Rob,
 
 Your SCADA expertise is valuable - but without a website showcasing your demos and projects, you're missing out on new contracts.
 
-I spent 15 years as a project engineer working with PLCs and SCADA systems. Now I build websites that show that technical expertise to other engineers and plant managers who are struggling with the same problems you've solved.
+I spent 15+ years in industrial controls and electrical — PLCs, SCADA on Ignition, panel builds, maintenance. Now I build the software and websites that show that work to the engineers and plant managers who buy it.
 
 What I build:
 - Case studies with technical details (not just pretty pictures)
@@ -416,7 +411,7 @@ Hi Steve,
 
 Your Control Dynamics website is outdated - but your controls integration expertise deserves better online presence.
 
-I spent 15 years as a project engineer working with PLCs, SCADA systems, and industrial automation. Now I build websites that turn your technical skills into sales opportunities - from PLC programming to full automation solutions.
+I spent 15+ years in industrial controls and electrical — PLCs, SCADA on Ignition, panel builds, maintenance. Now I build the software and websites that turn that kind of work into contracts.
 
 Most industrial tech companies struggle to showcase their capabilities online. I build websites that speak directly to technical buyers.
 
@@ -443,9 +438,9 @@ Hi Amanda,
 
 Your family business has incredible potential - but your website doesn't showcase your certifications properly.
 
-I'm a former industrial safety professional (15+ years LOTO programs, arc flash studies, OSHA compliance) who now builds websites for safety companies. Here's what I'd build for Safety Plus Consulting:
+I spent 15+ years in industrial controls and electrical, and I wrote the LOTO procedures and the arc flash program for the plants I worked in. Now I build the sites and tools that get that documentation in front of the people who need it. Here's what I'd build for Safety Plus Consulting:
 
-**Safety Documentation Site ($450)**
+**Safety Documentation Site **
 - LOTO procedure hosting with PDF downloads for insurance/OSHA
 - Arc flash study results in easy-to-share format
 - Certification display that impresses auditors
@@ -509,14 +504,14 @@ Hi Dan,
 
 Your Precision Electrical business is solid - but your website doesn't generate leads the way it should.
 
-I built Tech Systems Inc's site using my industrial electrical background. The result? 40% more inquiries in 3 months.
+I build for people with your background — I spent 15 years in industrial controls and electrical before I started doing this.
 
 Here's what I'd build for you:
 - Photo gallery of your actual installations
 - Before/after electrical upgrade case studies
 - Testimonial section for client references
-- Contact form that generates 3-5 new leads/month
-- $400 investment pays for itself in 2 months
+- Contact form that captures inquiries, with your phone number one tap away
+- Fixed price, agreed before I start, no surprises
 
 Ready to see a quick mockup of your work gallery?
 
@@ -525,7 +520,6 @@ https://industrialweb.site/
 
 Best,
 Kane Thornberry
-Former Electrical Contractor / Web Builder
 (417) 658-2706
 
 
@@ -542,7 +536,7 @@ Hi Tina,
 
 Your union contractor credentials are valuable - but your current website doesn't showcase them properly.
 
-I'm a former controls engineer with 15+ years experience (Rockwell Automation trained, Ignition SCADA certified). I understand how to communicate technical expertise to technical buyers.
+I spent 15+ years in PLC and HMI work and SCADA on Ignition — I'm Ignition certified and have done Rockwell programming. I build the sites and tools that show that work to the people who buy it.
 
 Most industrial tech companies struggle to showcase their capabilities online. I build websites that turn your technical skills into sales opportunities - from PLC programming to full automation solutions.
 
@@ -569,16 +563,16 @@ Hi Carl,
 
 Your OSHA specialist expertise is huge - but without a website, new companies don't know you exist.
 
-I'm a former industrial safety professional (15+ years LOTO programs, arc flash studies, OSHA compliance) who now builds websites for safety companies. Here's what I'd build for Safety Management Solutions:
+I spent 15+ years in industrial controls and electrical, and I wrote the LOTO procedures and the arc flash program for the plants I worked in. Now I build the sites and tools that get that documentation in front of the people who need it. Here's what I'd build for Safety Management Solutions:
 
-**Safety Documentation Site ($450)**
+**Safety Documentation Site **
 - LOTO procedure hosting with PDF downloads for insurance/OSHA
 - Arc flash study results in easy-to-share format
 - Certification display that impresses auditors
 - SEO for "safety consultant Joplin MO"
 - Mobile-friendly for field safety meetings
 
-Quick proof - I built a site for a similar Joplin safety company and they got 3 new safety audits booked in the first month.
+The two builds on my portfolio are real businesses — you can click through and judge them yourself.
 
 Want to see a quick mockup?
 
@@ -587,7 +581,6 @@ https://industrialweb.site/
 
 Best,
 Kane Thornberry
-Industrial Web Solutions
 (417) 658-2706
 
 
@@ -604,7 +597,7 @@ Hi Melissa,
 
 Your university research projects are impressive - but your website doesn't showcase them properly to attract funding or partnerships.
 
-I spent 15 years as a project engineer working with PLCs and SCADA systems. Now I build websites that show that technical expertise to other engineers and plant managers who are struggling with the same problems you've solved.
+I spent 15+ years in industrial controls and electrical — PLCs, SCADA on Ignition, panel builds, maintenance. Now I build the software and websites that show that work to the engineers and plant managers who buy it.
 
 What I build:
 - Case studies with technical details (not just pretty pictures)
@@ -638,14 +631,14 @@ Hi Bill,
 
 Your 40 years of mechanical experience is impressive - but a basic website means prospects can't see the value you bring.
 
-I built Tech Systems Inc's site using my industrial electrical background. The result? 40% more inquiries in 3 months.
+I build for people with your background — I spent 15 years in industrial controls and electrical before I started doing this.
 
 Here's what I'd build for Industrial Solutions Group:
 - Photo gallery of your actual installations
 - Before/after mechanical upgrade case studies
 - Testimonial section for client references
-- Contact form that generates 3-5 new leads/month
-- $400 investment pays for itself in 2 months
+- Contact form that captures inquiries, with your phone number one tap away
+- Fixed price, agreed before I start, no surprises
 
 Ready to see a quick mockup of your work gallery?
 
@@ -654,7 +647,6 @@ https://industrialweb.site/
 
 Best,
 Kane Thornberry
-Former Electrical Contractor / Web Builder
 (417) 658-2706
 
 
@@ -671,7 +663,7 @@ Hi Deb,
 
 Your SCADA expertise is valuable - but without a website showcasing your demos and projects, you're missing out on new contracts.
 
-I spent 15 years as a project engineer working with PLCs and SCADA systems. Now I build websites that show that technical expertise to other engineers and plant managers who are struggling with the same problems you've solved.
+I spent 15+ years in industrial controls and electrical — PLCs, SCADA on Ignition, panel builds, maintenance. Now I build the software and websites that show that work to the engineers and plant managers who buy it.
 
 What I build:
 - Case studies with technical details (not just pretty pictures)
@@ -705,9 +697,9 @@ Hi Nancy,
 
 Your regional focus on safety expertise is valuable - but your current website doesn't showcase your work examples properly.
 
-I'm a former industrial safety professional (15+ years LOTO programs, arc flash studies, OSHA compliance) who now builds websites for safety companies. Here's what I'd build for Safety Compliance Experts:
+I spent 15+ years in industrial controls and electrical, and I wrote the LOTO procedures and the arc flash program for the plants I worked in. Now I build the sites and tools that get that documentation in front of the people who need it. Here's what I'd build for Safety Compliance Experts:
 
-**Safety Documentation Site ($450)**
+**Safety Documentation Site **
 - LOTO procedure hosting with PDF downloads for insurance/OSHA
 - Arc flash study results in easy-to-share format
 - Certification display that impresses auditors
@@ -721,7 +713,6 @@ https://industrialweb.site/
 
 Best,
 Kane Thornberry
-Industrial Web Solutions
 (417) 658-2706
 
 
@@ -738,7 +729,7 @@ Hi Dave,
 
 Your 15 years running a family business is impressive - but your website doesn't showcase your project gallery properly to attract new clients.
 
-I'm a former controls engineer with 15+ years experience (Rockwell Automation trained, Ignition SCADA certified). I understand how to communicate technical expertise to technical buyers.
+I spent 15+ years in PLC and HMI work and SCADA on Ignition — I'm Ignition certified and have done Rockwell programming. I build the sites and tools that show that work to the people who buy it.
 
 Most industrial tech companies struggle to showcase their capabilities online. I build websites that turn your technical skills into sales opportunities - from PLC programming to full automation solutions.
 
