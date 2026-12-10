@@ -23,7 +23,7 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--signal);outline-offset:3px}
 header{border-bottom:2px solid var(--line);background:#fff}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:12px;font:700 24px/1 var(--head);letter-spacing:.02em;text-decoration:none}.logo img{width:64px;height:64px;border-radius:8px;display:block}
+.logo{display:flex;align-items:center;gap:12px;font:700 24px/1 var(--head);letter-spacing:.02em;text-decoration:none}.logo img{width:64px;height:64px;object-fit:contain;border-radius:8px;display:block}
 nav{display:flex;gap:22px;font-weight:500;font-size:16px}
 nav a{text-decoration:none;border-bottom:2px solid transparent}
 nav a:hover{border-color:var(--cyan)}
@@ -98,7 +98,12 @@ ol.steps p{margin:6px 0 0;color:var(--mute);font-size:16px}
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
 footer{border-top:2px solid var(--line);padding:22px 0;font-size:14px;color:var(--mute)}
 @media (max-width:860px){
-  .hero,.contact,.about{grid-template-columns:1fr;gap:32px}
+  .hero,.contact,.about{grid-template-columns:1fr;gap:24px}
+  .hero{padding:28px 0 36px}
+  .hero h1{font-size:clamp(38px,10vw,52px)}
+  .hero p{margin:14px 0 22px;max-width:none}
+  .tb th,.tb td{padding:12px 14px}
+  .tb th{width:38%}
   .work,.work.real,.tiers{grid-template-columns:1fr}
   .feat{grid-template-columns:1fr}.feat div{border-right:0!important;border-bottom:1px solid var(--line)!important}.feat div:last-child{border-bottom:0!important}
   ol.steps{grid-template-columns:1fr 1fr}ol.steps li:nth-child(2){border-right:0}ol.steps li:nth-child(-n+2){border-bottom:1px solid var(--line)}
@@ -146,7 +151,7 @@ ol.steps li::before{display:inline-block;background:#e3f6fb;color:var(--cyan-d);
     <p>I’m Kane Thornberry — 15+ years in industrial controls and electrical, from PLC and SCADA systems and panel builds to LOTO and arc flash programs. I build the tools your crew actually uses: downtime escalation and tracking, troubleshooting references, training apps for maintenance techs. And when you need a site that shows that work to the people who hire you, I build that too.</p>
     <a class="btn" href="#contact">Ask for a free site review</a>
   </div>
-  <img src="assets/logo.png" alt="Industrial Web Solutions" style="grid-column:2;justify-self:end;width:220px;height:auto;margin:0 0 18px">
+  
   <table class="tb" aria-label="Project summary">
     <tr><th>Project</th><td><strong>Your website, app or tool</strong></td></tr>
     <tr><th>Built for</th><td>Safety, controls, electrical and maintenance firms</td></tr>
@@ -224,7 +229,7 @@ ol.steps li::before{display:inline-block;background:#e3f6fb;color:var(--cyan-d);
         <li>Basic contact form</li>
         <li>Domain and Google Business setup help</li>
         <li>1 round of revisions</li>
-      </ul><a class="btn" href="mailto:industrialwebdesign@outlook.com?subject=One%20Page%20package">Ask about One Page</a></div>
+      </ul><a class="btn" href="mailto:industrialwebsolutions@outlook.com?subject=One%20Page%20package">Ask about One Page</a></div>
     </article>
     <article class="tier pop">
       <span class="flag">MOST POPULAR</span>
@@ -237,7 +242,7 @@ ol.steps li::before{display:inline-block;background:#e3f6fb;color:var(--cyan-d);
         <li>Local search basics</li>
         <li>2 rounds of revisions</li>
         <li>30 days of free updates after launch</li>
-      </ul><a class="btn" href="mailto:industrialwebdesign@outlook.com?subject=Four%20Page%20package">Ask about Four Page</a></div>
+      </ul><a class="btn" href="mailto:industrialwebsolutions@outlook.com?subject=Four%20Page%20package">Ask about Four Page</a></div>
     </article>
     <article class="tier">
       <div class="top"><h3>Full Site</h3><p>For growing contractors and integrators who win work on proof and detail.</p><div class="price">$2,000 <small>one time</small></div></div>
@@ -250,7 +255,7 @@ ol.steps li::before{display:inline-block;background:#e3f6fb;color:var(--cyan-d);
         <li>Careers page for hiring</li>
         <li>3 rounds of revisions</li>
         <li>60 days of free updates after launch</li>
-      </ul><a class="btn" href="mailto:industrialwebdesign@outlook.com?subject=Full%20Site%20package">Ask about Full Site</a></div>
+      </ul><a class="btn" href="mailto:industrialwebsolutions@outlook.com?subject=Full%20Site%20package">Ask about Full Site</a></div>
     </article>
   </div>
   <p class="fine"><strong>Optional care plan, $39 a month:</strong> hosting, security updates, backups and up to one hour of edits a month on any package. Prices cover the build; domain registration is billed at cost.</p>
@@ -271,11 +276,11 @@ ol.steps li::before{display:inline-block;background:#e3f6fb;color:var(--cyan-d);
   <div>
     <h2>Let’s look at your current site</h2>
     <p class="lede">Send me your website address, or tell me you don’t have one yet. I’ll reply with a few specific suggestions at no charge.</p>
-    <a class="btn" href="mailto:industrialwebdesign@outlook.com?subject=Website%20review">Email me</a>
+    <a class="btn" href="mailto:industrialwebsolutions@outlook.com?subject=Website%20review">Email me</a>
   </div>
   <table class="tb" aria-label="Contact details">
     <tr><th>Business</th><td><strong>Industrial Web Solutions</strong> · Kane Thornberry</td></tr>
-    <tr><th>Email</th><td><a href="mailto:industrialwebdesign@outlook.com">industrialwebdesign@outlook.com</a></td></tr>
+    <tr><th>Email</th><td><a href="mailto:industrialwebsolutions@outlook.com">industrialwebsolutions@outlook.com</a></td></tr>
     <tr><th>Phone</th><td><a href="tel:+14176582706">(417) 658-2706</a></td></tr>
     <tr><th>Serving</th><td>Missouri, Kansas, Oklahoma and Northwest Arkansas, remote</td></tr>
     <tr><th>Best for</th><td>Safety, controls, electrical, maintenance</td></tr>

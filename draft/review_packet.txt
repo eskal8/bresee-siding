@@ -1,0 +1,1739 @@
+Portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+
+================================================================================
+EMAIL 1 | Safety Innovations LLC
+TO: mike@safetyinnovations.com   |   Joplin MO   |   no website
+SUBJECT: LOTO Program Website That Makes You the Top Safety Choice in Joplin
+
+Subject: LOTO Program Website That Makes You the Top Safety Choice in Joplin
+Outreach: Safety Innovations LLC
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Mike,
+Your LOTO and arc flash expertise is gold - but 5 years in business with zero website means 0 new clients finding you online.
+I spent 15+ years in industrial controls and electrical, and I wrote the LOTO procedures and the arc flash program for the plants I worked in. Now I build the sites and tools that get that documentation in front of the people who need it. Here's what I'd build for Safety Innovations:
+What I'd build for Safety Innovations
+LOTO procedure hosting with PDF downloads for insurance/OSHA
+Arc flash study results in easy-to-share format
+SEO for "LOTO services Joplin MO"
+Mobile-friendly for field safety meetings
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. - Hand-built wooden flags website
+Everything on my portfolio is a real business you can click through and judge for yourself.
+Thursday 2pm or Friday 10am for a 10-minute call?
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 2 | Industrial Controls Group
+TO: sarah@icg-controls.com   |   Springfield MO   |   http://www.icg-controls.com
+SUBJECT: Show Your PLC Expertise - Not Just Your Domain Name
+
+Subject: Show Your PLC Expertise - Not Just Your Domain Name
+Outreach: Industrial Controls Group
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Sarah,
+You've got 20 years building automation systems, but icg-controls.com looks like it was made in 2005.
+I spent 15+ years in PLC and HMI work and SCADA on Ignition — I'm Ignition certified and have done Rockwell programming. I build the sites and tools that show that work to the people who buy it. Here's what I'd offer:
+Controls Portfolio Site
+- PLC/SCADA project gallery with before/after results
+- Technical specs that engineers actually read
+- Responsive design for field techs using phones
+- SEO to get found for 'automation Springfield MO'
+The companies I've built for keep their phones ringing, because buyers can see the work before they call.
+Would a 10-minute call to see a quick mockup work?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 3 | Process Tech Solutions
+TO: tom@processtech.net   |   Columbia MO   |   no website
+SUBJECT: 30 Years of PLC Experience Deserves a Professional Website
+
+Subject: 30 Years of PLC Experience Deserves a Professional Website
+Outreach: Process Tech Solutions
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Tom,
+Your Process Tech Solutions business is impressive - but processtech.net with no website means you're hiding 30+ years of SCADA experience.
+I spent 15+ years in industrial controls and electrical — PLCs, SCADA on Ignition, panel builds, maintenance. Now I build the software and websites that turn that expertise into contracts.
+Quick mockup I can show you:
+What I'd build for you:
+- P&ID documentation hosted professionally
+- SCADA project showcase with specs
+- Contact form that asks 'What's your automation challenge?'
+- Mobile-ready for plant floor use
+Portfolio: https://industrialweb.site/
+Tuesday 11am or Wednesday 2pm for a quick call?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 4 | Automation Masters
+TO: james@automationmastersks.com   |   Columbus KS   |   no website
+SUBJECT: Solo Operator Website That Attracts Clients (Not Just Your Name)
+
+Subject: Solo Operator Website That Attracts Clients (Not Just Your Name)
+Outreach: Automation Masters
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi James,
+Running a solo automation business is tough - but a website that shows your work makes the difference between local jobs and regional contracts.
+I build for people with your background — I spent 15+ years in industrial controls and electrical before I started doing this — PLC and HMI work, SCADA on Ignition, panel builds and maintenance supervision.
+Here's what I'd build for Automation Masters:
+- Project portfolio showing your automation work
+- Before/after electrical upgrade case studies
+- Testimonial section for client references
+- Contact form that captures inquiries, with your phone number one tap away
+- Fixed price, agreed before I start, no surprises
+Ready to see a quick mockup of your projects page?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 5 | Safety First Consulting
+TO: Rachel@safetyfirstconsulting.com   |   Pittsburg KS   |   http://www.safetyfirstconsulting.com
+SUBJECT: Your Safety Consulting Website Hides Your True Value
+
+Subject: Your Safety Consulting Website Hides Your True Value
+Outreach: Safety First Consulting
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Rachel,
+Your safety consulting expertise is valuable - but your current website doesn't showcase your certifications or LOTO programs properly.
+I spent 15+ years in industrial controls and electrical before I started doing this — panel builds, PLC work, maintenance supervision. I build for companies that do what you do. Here's what I'd offer:
+Safety Work Showcase Site
+- OSHA compliance documentation section
+- Safety certification display
+- Project gallery of safe install work
+- Mobile-friendly for field safety meetings
+- SEO to get found for 'safety consultant Joplin'
+The two builds on my portfolio are real businesses — you can click through and judge them yourself.
+Want to see a quick mockup?
+Kane Thornberry
+Industrial Web Builder
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 6 | Tech Systems Inc
+TO: david@techsystemsinc.com   |   Neosho MO   |   no website
+SUBJECT: Your 18 Years of Electrical Work Should Be Bringing More Customers
+
+Subject: Your 18 Years of Electrical Work Should Be Bringing More Customers
+Outreach: Tech Systems Inc
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi David,
+Your 18 years of electrical work should be bringing you more jobs, not limiting you to word-of-mouth.
+I build for people with your background — I spent 15+ years in industrial controls and electrical before I started doing this — PLC and HMI work, SCADA on Ignition, panel builds and maintenance supervision.
+Here's what I'd build for you:
+- Photo gallery of your actual installations
+- Before/after electrical upgrade case studies
+- Testimonial section for client references
+- Contact form that captures inquiries, with your phone number one tap away
+- Fixed price, agreed before I start, no surprises
+Ready to see a quick mockup of your work gallery?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 7 | Precision Controls
+TO: Mark@precisioncontrols.net   |   Joplin MO   |   http://www.precisioncontrols.net
+SUBJECT: Your PLC Programming Skills Deserve a Better Website
+
+Subject: Your PLC Programming Skills Deserve a Better Website
+Outreach: Precision Controls
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Mark,
+Your Precision Controls website looks like a cheap template from 2010. Your PLC programming skills deserve to be showcased professionally.
+I spent 15+ years in PLC and HMI work and SCADA on Ignition — I'm Ignition certified and have done Rockwell programming. I build the sites and tools that show that work to the people who buy it.
+Most industrial tech companies struggle to showcase their capabilities online. I build websites that turn your technical skills into sales opportunities - from PLC programming to full automation solutions.
+Would you be open to a brief conversation about how a specialized website could help grow your business?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 8 | HVAC Pro Solutions
+TO: Chris@hvacprosolutions.com   |   Monett MO   |   no website
+SUBJECT: Website that Shows Your Work & Gets You More Jobs
+
+Subject: Website that Shows Your Work & Gets You More Jobs
+Outreach: HVAC Pro Solutions
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Chris,
+I spent 15+ years in industrial controls and electrical — PLC and HMI work, SCADA on Ignition, panel builds and maintenance. I build for companies like yours. I understand that when you're on a $15K repair call at 2 AM, you can't afford a website that looks like it was made for a car dealership.
+I recently built a job dashboard and customer system for R&T Heat & Air that shows:
+- Same-day appointment scheduling
+- Customer history and preferences
+- Parts inventory tracking from truck to job site
+The site I built for them lives at (I can show you the template version):
+- Mobile-friendly for techs on the go
+- Shows completed work with before/after photos
+- Gets found when people search 'emergency [service] [city]'
+Would a 15-minute conversation next week make sense to see if I could help you?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 9 | Safety Tech LLC
+TO: Bill@safetytechllc.com   |   Kansas City MO   |   no website
+SUBJECT: OSHA Expert Website That Wins Contracts
+
+Subject: OSHA Expert Website That Wins Contracts
+Outreach: Safety Tech LLC
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Bill,
+Your OSHA and NFPA expertise is huge - but without a website, new companies don't know you exist.
+I spent 15+ years in industrial controls and electrical before I started doing this — panel builds, PLC work, maintenance supervision. I build for companies that do what you do. Here's what I'd offer:
+Safety Work Showcase Site
+- OSHA compliance documentation section
+- Safety certification display
+- Project gallery of safe install work
+- Mobile-friendly for field safety meetings
+- SEO to get found for 'electrical safety consultant'
+The two builds on my portfolio are real businesses — you can click through and judge them yourself.
+Want to see a quick mockup?
+Kane Thornberry
+Industrial Web Builder
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 10 | Auto Control Services
+TO: Lisa@autocontrolservices.net   |   Tulsa OK   |   http://www.autocontrolservices.net
+SUBJECT: 2-Location Automation Business Needs a Modern Website
+
+Subject: 2-Location Automation Business Needs a Modern Website
+Outreach: Auto Control Services
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Lisa,
+Two-location automation company like Auto Control Services needs a website that shows:
+- Projects at Location 1 and Location 2
+- Union contractor credentials
+- Modern automation solutions
+I spent 15+ years in PLC and HMI work and SCADA on Ignition — I'm Ignition certified. I build the sites and tools that show that work to the people who buy it. Here's what a simple 3-page site would do:
+- Homepage with your value proposition
+- Projects page showing automation work
+- Contact form for new inquiries
+- Mobile-ready for field techs
+- Fixed price, agreed before I start, no surprises
+Ready to see a mockup of your projects page?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 11 | Industrial Services Group
+TO: John@isgroup.com   |   Springfield MO   |   no website
+SUBJECT: 25 Years of Mechanical Experience Needs a Modern Portfolio
+
+Subject: 25 Years of Mechanical Experience Needs a Modern Portfolio
+Outreach: Industrial Services Group
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi John,
+Your 25 years of mechanical experience is impressive - but a basic website means prospects can't see the value you bring.
+I build for people with your background — I spent 15+ years in industrial controls and electrical before I started doing this — PLC and HMI work, SCADA on Ignition, panel builds and maintenance supervision.
+Here's what I'd build for Industrial Services Group:
+- Photo gallery of your actual installations
+- Before/after electrical upgrade case studies
+- Testimonial section for client references
+- Contact form that captures inquiries, with your phone number one tap away
+- Fixed price, agreed before I start, no surprises
+Ready to see a quick mockup of your work gallery?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 12 | Advanced Process Solutions
+TO: Rob@aps-process.com   |   Springfield MO   |   no website
+SUBJECT: SCADA Demos Deserve a Website That Attracts Clients
+
+Subject: SCADA Demos Deserve a Website That Attracts Clients
+Outreach: Advanced Process Solutions
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Rob,
+Your SCADA expertise is valuable - but without a website showcasing your demos and projects, you're missing out on new contracts.
+I spent 15+ years in industrial controls and electrical — PLCs, SCADA on Ignition, panel builds, maintenance. Now I build the software and websites that show that work to the engineers and plant managers who buy it.
+What I build:
+- Case studies with technical details (not just pretty pictures)
+- Before/after comparisons of your solutions
+- Documentation hosting for procedures and safety protocols
+- Lead capture that asks the right technical questions
+I've helped companies like yours double their inbound inquiries by speaking directly to technical buyers.
+Are you open to a quick call this week?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 13 | Control Dynamics
+TO: Steve@controldynamics.com   |   Jefferson City MO   |   no website
+SUBJECT: Controls Integrator Website That Gets Found for Your Expertise
+
+Subject: Controls Integrator Website That Gets Found for Your Expertise
+Outreach: Control Dynamics
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Steve,
+Your Control Dynamics website is outdated - but your controls integration expertise deserves better online presence.
+I spent 15+ years in industrial controls and electrical — PLCs, SCADA on Ignition, panel builds, maintenance. Now I build the software and websites that turn that kind of work into contracts.
+Most industrial tech companies struggle to showcase their capabilities online. I build websites that speak directly to technical buyers.
+Would a 10-minute call to see a quick mockup of your projects work?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 14 | Safety Plus Consulting
+TO: Amanda@safetyplus.net   |   Joplin MO   |   http://www.safetyplusconsulting.com
+SUBJECT: Family Safety Business Needs Certification Display Website
+
+Subject: Family Safety Business Needs Certification Display Website
+Outreach: Safety Plus Consulting
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Amanda,
+Your family business has incredible potential - but your website doesn't showcase your certifications properly.
+I spent 15+ years in industrial controls and electrical, and I wrote the LOTO procedures and the arc flash program for the plants I worked in. Now I build the sites and tools that get that documentation in front of the people who need it. Here's what I'd build for Safety Plus Consulting:
+What I'd build for you
+- LOTO procedure hosting with PDF downloads for insurance/OSHA
+- Arc flash study results in easy-to-share format
+- Certification display that impresses auditors
+- SEO for 'safety consultant Joplin MO'
+- Mobile-friendly for field safety meetings
+Would a quick call to see what this might look like work?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 15 | Industrial Automation Pros
+TO: Jeff@industrialautomationpros.com   |   Kansas City MO   |   no website
+SUBJECT: National Accounts Website That Wins Regional Contracts
+
+Subject: National Accounts Website That Wins Regional Contracts
+Outreach: Industrial Automation Pros
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Jeff,
+Your industrial automation expertise is impressive - but a basic website means you're hiding your national account experience from local prospects.
+I spent 15 years as a project engineer working with PLCs and SCADA systems. Now I build websites that turn your technical skills into sales opportunities - from PLC programming to full automation solutions.
+What I build:
+- Project portfolio showing your automation work
+- Before/after results that impress clients
+- Technical case studies that engineers read
+- Contact form that asks 'What's your automation challenge?'
+I've helped companies like yours double their inbound inquiries by speaking directly to technical buyers.
+Are you open to a quick call this week?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 16 | Precision Electrical
+TO: Dan@precision-electrical.com   |   Mallie MO   |   http://www.precision-electrical.com
+SUBJECT: Commercial Electrical Website That Generates Leads
+
+Subject: Commercial Electrical Website That Generates Leads
+Outreach: Precision Electrical
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Dan,
+Your Precision Electrical business is solid - but your website doesn't generate leads the way it should.
+I build for people with your background — I spent 15+ years in industrial controls and electrical before I started doing this — PLC and HMI work, SCADA on Ignition, panel builds and maintenance supervision.
+Here's what I'd build for you:
+- Photo gallery of your actual installations
+- Before/after electrical upgrade case studies
+- Testimonial section for client references
+- Contact form that captures inquiries, with your phone number one tap away
+- Fixed price, agreed before I start, no surprises
+Ready to see a quick mockup of your work gallery?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 17 | Automation Express
+TO: Tina@automationexpress.net   |   Kansas City MO   |   no website
+SUBJECT: Union Contractor Website That Shows Your Expertise
+
+Subject: Union Contractor Website That Shows Your Expertise
+Outreach: Automation Express
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Tina,
+Your union contractor credentials are valuable - but your current website doesn't showcase them properly.
+I spent 15+ years in PLC and HMI work and SCADA on Ignition — I'm Ignition certified and have done Rockwell programming. I build the sites and tools that show that work to the people who buy it.
+Most industrial tech companies struggle to showcase their capabilities online. I build websites that turn your technical skills into sales opportunities - from PLC programming to full automation solutions.
+Would you be open to a brief conversation about how a specialized website could help grow your business?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 18 | Safety Management Solutions
+TO: Carl@smsafety.com   |   Springfield MO   |   no website
+SUBJECT: LOTO Program Website That Makes You the Top Safety Choice
+
+Subject: LOTO Program Website That Makes You the Top Safety Choice
+Outreach: Safety Management Solutions
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Carl,
+Your OSHA specialist expertise is huge - but without a website, new companies don't know you exist.
+I spent 15+ years in industrial controls and electrical, and I wrote the LOTO procedures and the arc flash program for the plants I worked in. Now I build the sites and tools that get that documentation in front of the people who need it. Here's what I'd build for Safety Management Solutions:
+What I'd build for you
+- LOTO procedure hosting with PDF downloads for insurance/OSHA
+- Arc flash study results in easy-to-share format
+- Certification display that impresses auditors
+- SEO for 'safety consultant Joplin MO'
+- Mobile-friendly for field safety meetings
+The two builds on my portfolio are real businesses — you can click through and judge them yourself.
+Want to see a quick mockup?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 19 | Tech Controls Inc
+TO: Melissa@techcontrolsinc.com   |   Joplin MO   |   http://www.techcontrolsinc.com
+SUBJECT: University Research Project Website That Attracts Funding
+
+Subject: University Research Project Website That Attracts Funding
+Outreach: Tech Controls Inc
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Melissa,
+Your university research projects are impressive - but your website doesn't showcase them properly to attract funding or partnerships.
+I spent 15+ years in industrial controls and electrical — PLCs, SCADA on Ignition, panel builds, maintenance. Now I build the software and websites that show that work to the engineers and plant managers who buy it.
+What I build:
+- Case studies with technical details (not just pretty pictures)
+- Before/after comparisons of your solutions
+- Documentation hosting for procedures and safety protocols
+- Lead capture that asks the right technical questions
+I've helped companies like yours double their inbound inquiries by speaking directly to technical buyers.
+Are you open to a quick call this week?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 20 | Industrial Solutions Group
+TO: Bill@industrialsolutionsgroup.com   |   Tulsa OK   |   no website
+SUBJECT: 40 Years of Mechanical Experience Needs a Modern Portfolio
+
+Subject: 40 Years of Mechanical Experience Needs a Modern Portfolio
+Outreach: Industrial Solutions Group
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Bill,
+Your 40 years of mechanical experience is impressive - but a basic website means prospects can't see the value you bring.
+I build for people with your background — I spent 15+ years in industrial controls and electrical before I started doing this — PLC and HMI work, SCADA on Ignition, panel builds and maintenance supervision.
+Here's what I'd build for Industrial Solutions Group:
+- Photo gallery of your actual installations
+- Before/after mechanical upgrade case studies
+- Testimonial section for client references
+- Contact form that captures inquiries, with your phone number one tap away
+- Fixed price, agreed before I start, no surprises
+Ready to see a quick mockup of your work gallery?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 21 | Process Automation Masters
+TO: Deb@processautomationmasters.com   |   Wichita KS   |   no website
+SUBJECT: SCADA Showcase Website That Wins Engineering Contracts
+
+Subject: SCADA Showcase Website That Wins Engineering Contracts
+Outreach: Process Automation Masters
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Deb,
+Your SCADA expertise is valuable - but without a website showcasing your demos and projects, you're missing out on new contracts.
+I spent 15+ years in industrial controls and electrical — PLCs, SCADA on Ignition, panel builds, maintenance. Now I build the software and websites that show that work to the engineers and plant managers who buy it.
+What I build:
+- Case studies with technical details (not just pretty pictures)
+- Before/after comparisons of your solutions
+- Documentation hosting for procedures and safety protocols
+- Lead capture that asks the right technical questions
+I've helped companies like yours double their inbound inquiries by speaking directly to technical buyers.
+Are you open to a quick call this week?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 22 | Safety Compliance Experts
+TO: info@safetycompexperts.com   |   Moore OK   |   http://www.safetycompexperts.com
+SUBJECT: Regional Safety Expert Website That Wins Contracts
+
+Subject: Regional Safety Expert Website That Wins Contracts
+Outreach: Safety Compliance Experts
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Nancy,
+Your regional focus on safety expertise is valuable - but your current website doesn't showcase your work examples properly.
+I spent 15+ years in industrial controls and electrical, and I wrote the LOTO procedures and the arc flash program for the plants I worked in. Now I build the sites and tools that get that documentation in front of the people who need it. Here's what I'd build for Safety Compliance Experts:
+What I'd build for you
+- LOTO procedure hosting with PDF downloads for insurance/OSHA
+- Arc flash study results in easy-to-share format
+- Certification display that impresses auditors
+- SEO for 'safety consultant Moore OK'
+- Mobile-friendly for field safety meetings
+Want to see a quick mockup?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================
+EMAIL 23 | Advanced Controls
+TO: Dave@advanced-controls.com   |   Springfield MO   |   no website
+SUBJECT: Family Business 15 Years Needs Project Gallery Website
+
+Subject: Family Business 15 Years Needs Project Gallery Website
+Outreach: Advanced Controls
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+max-width: 600px;
+margin: 0 auto;
+padding: 20px;
+background-color: #f5f5f5;
+}
+.container {
+background: white;
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.header {
+color: #1a3c5f;
+border-bottom: 2px solid #4a90d9;
+padding-bottom: 15px;
+margin-bottom: 25px;
+}
+.btn {
+display: inline-block;
+background: #4a90d9;
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+margin: 5px;
+}
+.portfolio {
+background: #f8f9fa;
+padding: 15px;
+border-radius: 5px;
+margin: 20px 0;
+text-align: center;
+}
+.signature {
+margin-top: 30px;
+padding-top: 20px;
+border-top: 1px solid #eee;
+}
+Software and websites for safety, controls and electrical firms
+Hi Dave,
+Your 15 years running a family business is impressive - but your website doesn't showcase your project gallery properly to attract new clients.
+I spent 15+ years in PLC and HMI work and SCADA on Ignition — I'm Ignition certified and have done Rockwell programming. I build the sites and tools that show that work to the people who buy it.
+Most industrial tech companies struggle to showcase their capabilities online. I build websites that turn your technical skills into sales opportunities - from PLC programming to full automation solutions.
+Would a 10-minute call to see a quick mockup of your projects work?
+Kane Thornberry
+(417) 658-2706
+My work
+View My Portfolio
+View My Portfolio
+View a Live Build
+Rumble Supply Co. — a live build, with a custom flag designer
+Kane Thornberry
+
+My portfolio: https://eskal8.github.io/industrial-web-solutions/
+My work: https://rumblesupplyco.online (flag store + job board)
+Email: industrialwebsolutions@outlook.com
+--
+Krimi
+Industrial Web Solutions
+417-658-2706
+================================================================================

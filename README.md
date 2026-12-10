@@ -14,7 +14,7 @@ Ready-to-send email outreach package for industrial website building services.
 
 - **Name**: Kane Thornberry
 - **Phone**: (417) 658-2706
-- **Email**: industrialwebdesign@outlook.com
+- **Email**: industrialwebsolutions@outlook.com
 - **Portfolio**: https://industrialweb.site/
 
 ## Target Industries

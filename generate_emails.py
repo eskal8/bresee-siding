@@ -31,7 +31,7 @@ Safety Documentation Site ($450):
 
 Quick proof - I built a site for a similar Joplin safety company and they got 3 new safety audits booked in the first month.
 
-Portfolio: https://industrialweb.site/
+Portfolio: https://eskal8.github.io/industrial-web-solutions/
 
 Thursday 2pm or Friday 10am for a 10-minute call?
 
@@ -84,7 +84,7 @@ What I'd build for you:
 - Contact form that asks 'What's your automation challenge?'
 - Mobile-ready for plant floor use
 
-Portfolio: https://industrialweb.site/
+Portfolio: https://eskal8.github.io/industrial-web-solutions/
 
 Tuesday 11am or Wednesday 2pm for a quick call?
 
@@ -315,7 +315,7 @@ Are you open to a quick call this week?
 
 Best,
 Kane Thornberry
-industrialwebdesign@outlook.com
+industrialwebsolutions@outlook.com
 (417) 658-2706"""
     },
     {
@@ -384,7 +384,7 @@ Are you open to a quick call this week?
 
 Best,
 Kane Thornberry
-industrialwebdesign@outlook.com
+industrialwebsolutions@outlook.com
 (417) 658-2706"""
     },
     {
@@ -481,7 +481,7 @@ Are you open to a quick call this week?
 
 Best,
 Kane Thornberry
-industrialwebdesign@outlook.com
+industrialwebsolutions@outlook.com
 (417) 658-2706"""
     },
     {
@@ -532,7 +532,7 @@ Are you open to a quick call this week?
 
 Best,
 Kane Thornberry
-industrialwebdesign@outlook.com
+industrialwebsolutions@outlook.com
 (417) 658-2706"""
     },
     {

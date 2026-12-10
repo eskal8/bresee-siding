@@ -21,7 +21,7 @@ from datetime import datetime
 from pathlib import Path
 
 # ===== CONFIGURATION - EDIT THESE =====
-OUTLOOK_EMAIL = "industrialwebdesign@outlook.com"
+OUTLOOK_EMAIL = "industrialwebsolutions@outlook.com"
 OUTLOOK_APP_PASSWORD = "YOUR_APP_PASSWORD_HERE"  # Replace with actual app password
 SENDER_NAME = "Kane Thornberry"
 SENDER_PHONE = "(417) 658-2706"
