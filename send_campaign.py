@@ -1,193 +1,197 @@
 #!/usr/bin/env python3
 """
-Email Campaign Sender - Industrial Web Design Leads
-Uses Outlook SMTP with App Password authentication.
+Email campaign sender - Industrial Web Solutions outreach.
 
-BEFORE RUNNING:
-1. Edit OUTLOOK_EMAIL and OUTLOOK_APP_PASSWORD below with your credentials
-2. Ensure 2FA is enabled on your Outlook account and generate an App Password
-   - https://account.microsoft.com/security
-3. Run: python send_campaign.py
+Sends the 23 emails in emails/ to the recipients in prospects.csv.
+Each email file names its target company in its <title> tag, so the
+lead list and the templates are matched by company name, never by
+index (an index match silently sends the wrong email to the wrong person).
 
-The script reads leads from leads.csv and sends the matching template
-from outreach-emails.txt (email 1 = lead 1, etc.)
+Credentials come from the environment only - never edit this file to add
+a password, and never commit one.
+
+USAGE
+    # 1. See exactly what would go out, without sending anything
+    python send_campaign.py --dry-run
+
+    # 2. Send a small first batch
+    python send_campaign.py --limit 3
+
+    # 3. Send the rest
+    python send_campaign.py
+
+REQUIRES
+    OUTLOOK_EMAIL         e.g. industrialwebsolutions@outlook.com
+    OUTLOOK_APP_PASSWORD  an Outlook app password, NOT your account password
+                          Generate at https://account.microsoft.com/security
+                          (requires 2FA enabled on the account)
 """
 
 import csv
+import os
+import re
 import smtplib
 import ssl
-from email.mime.text import MIMEText
+import sys
+import time
 from datetime import datetime
+from email.mime.text import MIMEText
+from email.mime.multipart import MIMEMultipart
 from pathlib import Path
 
-# ===== CONFIGURATION - EDIT THESE =====
-OUTLOOK_EMAIL = "industrialwebsolutions@outlook.com"
-OUTLOOK_APP_PASSWORD = "YOUR_APP_PASSWORD_HERE"  # Replace with actual app password
+HERE = Path(__file__).parent
+EMAILS_DIR = HERE / "emails"
+LEADS_FILE = HERE / "prospects.csv"
+SENT_LOG = HERE / "sent_emails.csv"
+
+OUTLOOK_EMAIL = os.environ.get("OUTLOOK_EMAIL", "industrialwebsolutions@outlook.com")
+OUTLOOK_APP_PASSWORD = os.environ.get("OUTLOOK_APP_PASSWORD", "")
 SENDER_NAME = "Kane Thornberry"
-SENDER_PHONE = "(417) 658-2706"
-PORTFOLIO_URL = "https://industrialweb.site/"
+PHONE = "(417) 658-2706"
 
-# Files
-LEADS_FILE = Path(__file__).parent / "leads.csv"
-DOUTREACH_FILE = Path(__file__).parent / "outreach-emails.txt"
-SENT_LOG = Path(__file__).parent / "sent_emails.csv"
-
-# SMTP Settings
 SMTP_SERVER = "smtp-mail.outlook.com"
 SMTP_PORT = 587
 
-# ===== END CONFIGURATION =====
+# Seconds between sends. Outlook throttles bursts; a steady drip also keeps
+# you out of spam folders.
+DELAY_SECONDS = 20
+
+SIGNATURE = f"""
+--
+{SENDER_NAME}
+Industrial Web Solutions
+{PHONE}
+"""
 
 
-def parse_outreach_emails(content: str) -> list[dict]:
-    """Parse the outreach-emails.txt file into structured emails."""
-    emails = []
-    emails_raw = content.split("=" * 80)
-
-    for block in emails_raw:
-        if not block.strip() or "EMAIL" not in block:
-            continue
-
-        lines = block.strip().split("\n")
-        company = ""
-        contact = ""
-        email = ""
-        subject = ""
-        body = ""
-
-        for i, line in enumerate(lines):
-            line = line.strip()
-            if line.startswith("Company:"):
-                company = line.split(":", 1)[1].strip()
-            elif line.startswith("Contact:"):
-                contact = line.split(":", 1)[1].strip()
-            elif line.startswith("Email:"):
-                email = line.split(":", 1)[1].strip()
-            elif line.startswith("Subject:"):
-                subject = line.split(":", 1)[1].strip()
-            elif i > 0 and "Email" not in lines[1:i+1].__str__():
-                if line and not line.startswith("="):
-                    body += line + "\n"
-
-        if email and subject:
-            body = body.strip()
-            # Remove signature block
-            if "Best," in body:
-                body = body.split("Best,")[0].strip()
-            emails.append({
-                "company": company,
-                "contact": contact,
-                "email": email,
-                "subject": subject,
-                "body": body
-            })
-    return emails
-
-
-def load_leads() -> list[dict]:
-    """Load leads from CSV file."""
-    leads = []
-    with open(LEADS_FILE, "r") as f:
-        reader = csv.DictReader(f)
-        for row in reader:
-            leads.append(row)
+def load_leads():
+    """Company name -> lead dict. Handles rows missing the Title column."""
+    if not LEADS_FILE.exists():
+        sys.exit(f"ERROR: {LEADS_FILE} not found. It holds the recipient list.")
+    leads = {}
+    with open(LEADS_FILE, encoding="utf-8") as f:
+        for row in csv.reader(f):
+            if not row or row[0].strip() in ("", "Company Name"):
+                continue
+            fields = [c.strip() for c in row]
+            company = fields[0]
+            email = next((c for c in fields if "@" in c), "")
+            leads[company] = {"company": company, "email": email}
     return leads
 
 
-def send_email(to_email: str, subject: str, body: str) -> dict:
-    """Send a single email via Outlook SMTP."""
-    msg = MIMEText(body, "plain")
+def load_templates():
+    """Company name -> (subject, filename)."""
+    templates = {}
+    for f in sorted(EMAILS_DIR.glob("*.html")):
+        text = f.read_text(encoding="utf-8")
+        subject = re.search(r"^Subject:\s*(.+)$", text, re.M)
+        company = re.search(r"<title>Outreach:\s*(.+?)</title>", text)
+        if not (subject and company):
+            print(f"  ! skipping {f.name}: no subject/title")
+            continue
+        templates[company.group(1).strip()] = (
+            subject.group(1).strip(), f.name)
+    return templates
+
+
+def already_sent():
+    if not SENT_LOG.exists():
+        return set()
+    done = set()
+    with open(SENT_LOG, encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            if row.get("success") == "True" and row.get("to_email"):
+                done.add(row["to_email"])
+    return done
+
+
+def log(to, subject, company, ok, err=""):
+    new = not SENT_LOG.exists()
+    with open(SENT_LOG, "a", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        if new:
+            w.writerow(["timestamp", "company", "to_email", "subject", "success", "error"])
+        w.writerow([datetime.now().isoformat(), company, to, subject, ok, err])
+
+
+def build_message(to, subject, filename):
+    msg = MIMEMultipart("alternative")
     msg["Subject"] = subject
-    msg["From"] = OUTLOOK_EMAIL
-    msg["To"] = to_email
-
-    try:
-        context = ssl.create_default_context()
-        with smtplib.SMTP(SMTP_SERVER, SMTP_PORT) as server:
-            server.starttls(context=context)
-            server.login(OUTLOOK_EMAIL, OUTLOOK_APP_PASSWORD)
-            server.send_message(msg)
-
-        return {"success": True, "error": None}
-    except Exception as e:
-        return {"success": False, "error": str(e)}
-
-
-def log_sent(lead: dict, email_info: dict, result: dict):
-    """Append to sent log CSV."""
-    file_exists = SENT_LOG.exists()
-
-    with open(SENT_LOG, "a", newline="") as f:
-        fieldnames = ["timestamp", "company", "contact", "to_email", "subject", "success", "error"]
-        writer = csv.DictWriter(f, fieldnames=fieldnames)
-
-        if not file_exists:
-            writer.writeheader()
-
-        writer.writerow({
-            "timestamp": datetime.now().isoformat(),
-            "company": lead.get("Company Name", ""),
-            "contact": lead.get("Contact Person", ""),
-            "to_email": lead.get("Email", ""),
-            "subject": email_info.get("subject", ""),
-            "success": result["success"],
-            "error": result.get("error", "")
-        })
+    msg["From"] = f"{SENDER_NAME} <{OUTLOOK_EMAIL}>"
+    msg["To"] = to
+    html = (EMAILS_DIR / filename).read_text(encoding="utf-8")
+    html = re.sub(r"^Subject:[^\n]*\n", "", html)
+    plain = re.sub(r"<[^>]+>", " ", html)
+    plain = re.sub(r"[ \t]+", " ", plain)
+    plain = re.sub(r"\n\s*\n+", "\n\n", plain)
+    msg.attach(MIMEText(plain + SIGNATURE, "plain", "utf-8"))
+    msg.attach(MIMEText(html, "html", "utf-8"))
+    return msg
 
 
 def main():
-    # Check configuration
-    if OUTLOOK_APP_PASSWORD == "YOUR_APP_PASSWORD_HERE":
-        print("ERROR: Set OUTLOOK_APP_PASSWORD in this script before running!")
-        print("Generate an App Password at: https://account.microsoft.com/security")
-        return
+    dry = "--dry-run" in sys.argv
+    limit = None
+    if "--limit" in sys.argv:
+        limit = int(sys.argv[sys.argv.index("--limit") + 1])
 
-    # Load data
+    if not dry and not OUTLOOK_APP_PASSWORD:
+        sys.exit("ERROR: OUTLOOK_APP_PASSWORD is not set.\n"
+                 "  Generate an app password at https://account.microsoft.com/security\n"
+                 "  then set it for this shell:\n"
+                 '    cmd:         set OUTLOOK_APP_PASSWORD=xxxx\n'
+                 "    powershell:  $env:OUTLOOK_APP_PASSWORD='xxxx'\n"
+                 "    bash:        export OUTLOOK_APP_PASSWORD=xxxx\n"
+                 "  Test safely first with --dry-run.")
+
     leads = load_leads()
-    with open(DOUTREACH_FILE, "r") as f:
-        emails = parse_outreach_emails(f.read())
+    templates = load_templates()
+    done = already_sent()
 
-    print(f"Loaded {len(leads)} leads and {len(emails)} email templates\n")
+    unmatched = [c for c in leads if c not in templates]
+    orphans = [c for c in templates if c not in leads]
+    if unmatched:
+        print(f"NOTE: {len(unmatched)} leads have no matching email file: {unmatched}")
+    if orphans:
+        print(f"NOTE: {len(orphans)} email files have no matching lead: {orphans}")
 
-    # Send emails
-    sent = 0
-    failed = 0
+    queue = [(c, leads[c], templates[c]) for c in leads
+             if c in templates and leads[c]["email"] and leads[c]["email"] not in done]
+    if limit:
+        queue = queue[:limit]
 
-    for i, lead in enumerate(leads):
-        if i >= len(emails):
-            break
+    print(f"\n{'DRY RUN - nothing will be sent' if dry else 'READY TO SEND'}")
+    print(f"  recipients in list : {len(leads)}")
+    print(f"  already sent       : {len(done)}")
+    print(f"  to send now        : {len(queue)}\n")
 
-        to_email = lead.get("Email", "").strip()
-        if not to_email or "@" not in to_email:
-            print(f"Skip {lead.get('Company Name', 'Unknown')}: no valid email")
+    sent = failed = 0
+    for i, (company, lead, (subject, filename)) in enumerate(queue, 1):
+        to = lead["email"]
+        print(f"[{i}/{len(queue)}] {company}  <{to}>")
+        print(f"         subject: {subject}")
+        if dry:
             continue
-
-        email_info = emails[i]
-
-        # Build full email body
-        body = f"""Hi {lead.get('Contact Person', '').split()[0] if lead.get('Contact Person') else ''},
-
-{email_info['body']}
-
-Best,
-{SENDER_NAME}
-{SENDER_NAME}
-{SENDER_PHONE}
-"""
-
-        print(f"Sending to {to_email} ({lead.get('Company Name', 'Unknown')})...")
-
-        result = send_email(to_email, email_info['subject'], body)
-        log_sent(lead, email_info, result)
-
-        if result["success"]:
-            print(f"  ✓ Sent successfully")
+        try:
+            msg = build_message(to, subject, filename)
+            ctx = ssl.create_default_context()
+            with smtplib.SMTP(SMTP_SERVER, SMTP_PORT, timeout=60) as s:
+                s.starttls(context=ctx)
+                s.login(OUTLOOK_EMAIL, OUTLOOK_APP_PASSWORD)
+                s.send_message(msg)
+            log(to, subject, company, True)
             sent += 1
-        else:
-            print(f"  ✗ Failed: {result['error']}")
+            print("         SENT")
+        except Exception as e:
+            log(to, subject, company, False, str(e))
             failed += 1
+            print(f"         FAILED: {e}")
+        if i < len(queue):
+            time.sleep(DELAY_SECONDS)
 
-    print(f"\nCampaign complete: {sent} sent, {failed} failed")
+    if not dry:
+        print(f"\nDone. {sent} sent, {failed} failed. Log: {SENT_LOG}")
 
 
 if __name__ == "__main__":
