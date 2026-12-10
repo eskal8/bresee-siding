@@ -31,7 +31,7 @@ Safety Documentation Site ($450):
 
 Quick proof - I built a site for a similar Joplin safety company and they got 3 new safety audits booked in the first month.
 
-Portfolio: https://eskal8.github.io/industrial-web-solutions/
+Portfolio: https://industrialweb.site/
 
 Thursday 2pm or Friday 10am for a 10-minute call?
 
@@ -84,7 +84,7 @@ What I'd build for you:
 - Contact form that asks 'What's your automation challenge?'
 - Mobile-ready for plant floor use
 
-Portfolio: https://eskal8.github.io/industrial-web-solutions/
+Portfolio: https://industrialweb.site/
 
 Tuesday 11am or Wednesday 2pm for a quick call?
 
@@ -651,7 +651,7 @@ def generate_html_email(email_data: dict, index: int) -> tuple[str, str]:
         
         <div class="portfolio">
             <strong>My work</strong><br>
-            <a href="https://eskal8.github.io/industrial-web-solutions/" class="btn">View My Portfolio</a><br>
+            <a href="https://industrialweb.site/" class="btn">View My Portfolio</a><br>
             <a href="https://rumblesupplyco.online" class="btn">View a Live Build</a>
             <p><small>Rumble Supply Co. - Industrial website design portfolio</small></p>
         </div>
